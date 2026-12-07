@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    --bg-primary: #07111F;
+    --bg-secondary: #0B1628;
+    --bg-surface: #101C2E;
+    --card-surface: #132238;
+    --card-elevated: #172840;
+    --card-hover: #1C3049;
+
+    --accent-cyan: #35D8FF;
+    --accent-blue: #438CFF;
+    --accent-violet: #A56CFF;
+    --accent-emerald: #35D6A0;
+    --accent-amber: #F6BE57;
+    --accent-danger: #FF6A75;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color-scheme: dark;
+    background-color: #07111F;
+    color: #F2F6FC;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Futuristic Midnight-Navy Command Center Grid */
+.command-grid-bg {
+  background-color: #07111F;
+  background-image:
+    radial-gradient(ellipse 75% 45% at 50% -8%, rgba(53, 216, 255, 0.11), transparent 72%),
+    radial-gradient(ellipse 50% 35% at 85% 15%, rgba(165, 108, 255, 0.06), transparent 70%),
+    linear-gradient(to right, rgba(35, 58, 92, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 58, 92, 0.24) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+}
+
+.midnight-theme-bg {
+  background-color: #050B14;
+  background-image:
+    radial-gradient(ellipse 75% 45% at 50% -8%, rgba(67, 140, 255, 0.12), transparent 72%),
+    linear-gradient(to right, rgba(30, 48, 76, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 48, 76, 0.22) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+/* Active-Only Workflow Connector Pulse (strictly applied when a backend workflow is running) */
+@keyframes energymindFlowDash {
+  0% {
+    stroke-dashoffset: 36;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.workflow-conduit-active {
+  stroke-dasharray: 7 5;
+  animation: energymindFlowDash 0.85s linear infinite;
+}
+
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07111F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C3049;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2B476B;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

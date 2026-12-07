@@ -1,0 +1,6 @@
+{
+  "name": "EnergyMind AI",
+  "description": "Adaptive AI for Intelligent Building Energy Management — Research Platform featuring the AERO Algorithm, Context-Drift Gate, Demand Forecasting, Anomaly Detection, and Constraint-Aware Optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
